@@ -105,6 +105,9 @@ subtitle: Working together for our students
       </div>
 
       <div class="partner-card">
+        <div class="partner-card-logo partner-card-logo-img">
+          <img src="{{ '/assets/images/partners/connected-north-logo.png' | relative_url }}" alt="Connected North Logo">
+        </div>
         <h3>Connected North</h3>
         <p class="partner-tagline">Live Learning Beyond the Community</p>
         <p>
@@ -178,6 +181,25 @@ subtitle: Working together for our students
         </ul>
         <a href="https://martenfalls.com/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
           Visit MFFN Website
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px;">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      </div>
+
+      <div class="partner-card">
+        <div class="partner-card-logo partner-card-logo-img">
+          <img src="{{ '/assets/images/partners/nan-logo.svg' | relative_url }}" alt="Nishnawbe Aski Nation Logo">
+        </div>
+        <h3>Nishnawbe Aski Nation (NAN)</h3>
+        <p class="partner-tagline">Regional Political & Territorial Representation</p>
+        <p>
+          Nishnawbe Aski Nation is the political territorial organization representing 49 First Nations across Treaty 9 and the Ontario portion of Treaty 5, including Marten Falls First Nation. NAN advocates for First Nations' rights and self-determination across the territory, with departments working on behalf of member communities on priorities including education, early learning and child care, health, and water initiatives.
+        </p>
+        <a href="https://www.nan.ca/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+          Visit NAN Website
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px;">
             <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
             <polyline points="15 3 21 3 21 9"></polyline>
