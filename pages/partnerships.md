@@ -166,6 +166,9 @@ subtitle: Working together for our students
 
     <div class="partners-grid">
       <div class="partner-card">
+        <div class="partner-card-logo partner-card-logo-img">
+          <img src="{{ '/assets/images/partners/marten-falls-logo.png' | relative_url }}" alt="Marten Falls First Nation Logo">
+        </div>
         <h3>Marten Falls First Nation</h3>
         <p>
           Henry Coaster Memorial School proudly serves the Marten Falls First Nation community.
