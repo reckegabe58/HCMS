@@ -16,7 +16,24 @@ students: 8
 door_photo: /assets/images/classrooms/grade-7-8/door-photo.jpg
 newsletter_folder: grade-7-8
 show_daily_schedule: true
-show_photo_gallery: false
+show_photo_gallery: true
+photos:
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-friday-fire-circle.jpg
+    alt: Grade 7/8 students gathered around the fire for their weekly Friday sharing circle
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-outdoor-education-fish.jpg
+    alt: A knowledge keeper teaching Grade 7/8 students how to clean fish during outdoor land-based education
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-bannock-making.jpg
+    alt: Grade 7/8 students mixing bannock dough together
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-science-bridge-building.jpg
+    alt: Grade 7/8 students testing a bridge built from books, paper, and rocks in science class
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-tissue-paper-art-1.jpg
+    alt: Grade 7/8 student gluing a tissue paper collage art project
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-tissue-paper-art-2.jpg
+    alt: Grade 7/8 students working on tissue paper collage art with their teacher
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-art-gallery-wall.jpg
+    alt: Finished tissue paper collage artwork displayed on the Grade 7/8 "Gallery Wall"
+  - src: /assets/images/classrooms/grade-7-8/grade-7-8-math-place-value.jpg
+    alt: Grade 7/8 student working through a place value math worksheet
 teacher_photos:
   - name: Madison Leighton
     bio:

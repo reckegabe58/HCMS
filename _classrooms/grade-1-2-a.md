@@ -15,7 +15,30 @@ door_photo: /assets/images/classrooms/grade-1-2-a/door-photo.jpg
 hero_image: /assets/images/classrooms/grade-1-2-a/door-photo.jpg
 newsletter_folder: grade-1-2-a
 show_daily_schedule: true
-show_photo_gallery: false
+show_photo_gallery: true
+photos:
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-hoop-dancing-1.jpg
+    alt: Grade 1/2 students learning hoop dancing from a knowledge keeper
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-hoop-dancing-2.jpg
+    alt: Grade 1/2 students practising with hoops in the classroom
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-hoop-dancing-3.jpg
+    alt: A Grade 1/2 student holding up hoops during a hoop dancing lesson
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-river-walk-1.jpg
+    alt: Grade 1/2 students walking along the riverbank during a land-based learning outing
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-river-walk-2.jpg
+    alt: Grade 1/2 students exploring the shoreline on a sunny fall day
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-jam-making-1.jpg
+    alt: A Grade 1/2 student helping stir a pot of blueberries for jam-making
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-jam-making-2.jpg
+    alt: A Grade 1/2 student mashing blueberries to make jam
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-barn-owl-music.jpg
+    alt: Students playing guitar and keyboard during the Barn Owl Music program
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-playdough-letters-1.jpg
+    alt: A Grade 1/2 student forming letters out of playdough
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-playdough-letters-2.jpg
+    alt: A Grade 1/2 student showing off his playdough letter work
+  - src: /assets/images/classrooms/grade-1-2-a/grade-1-2-a-place-value-cubes.jpg
+    alt: Grade 1/2 students using linking cubes for a place value math activity
 teacher_photos:
   - name: Lyracel Sabado
     photo: /assets/images/classrooms/grade-1-2-a/lyracel-sabado-headshot.jpg

@@ -17,12 +17,20 @@ newsletter_folder: grade-5-6
 show_daily_schedule: true
 show_photo_gallery: true
 photos:
-  - src: /assets/images/classrooms/grade-5-6/IMG_2236.jpg
-    alt: Grade 5/6 classroom learning
-  - src: /assets/images/classrooms/grade-5-6/IMG_2784.jpg
-    alt: Students engaged in activities
-  - src: /assets/images/classrooms/grade-5-6/IMG_2830.jpg
-    alt: Classroom learning environment
+  - src: /assets/images/classrooms/grade-5-6/grade-5-6-friday-fire-circle-1.jpg
+    alt: Grade 5/6 students and Mr. Avtar at their weekly Friday fire circle outside HCMS
+  - src: /assets/images/classrooms/grade-5-6/grade-5-6-friday-fire-circle-2.jpg
+    alt: Grade 5/6 students gathered around the fire on a sunny Friday morning
+  - src: /assets/images/classrooms/grade-5-6/grade-5-6-knowledge-keeper-visit.jpg
+    alt: A knowledge keeper sharing cultural teachings with the Grade 5/6 class
+  - src: /assets/images/classrooms/grade-5-6/grade-5-6-drum-circle-hoop-dancing.jpg
+    alt: Grade 5/6 students in a gym drum circle while others practise hoop dancing
+  - src: /assets/images/classrooms/grade-5-6/grade-5-6-lego-building-1.jpg
+    alt: Grade 5/6 student building a tall Lego structure for a math measurement activity
+  - src: /assets/images/classrooms/grade-5-6/grade-5-6-lego-building-2.jpg
+    alt: Grade 5/6 students building Lego towers near the classroom's calm corner
+  - src: /assets/images/classrooms/grade-5-6/grade-5-6-math-puzzle-blocks.jpg
+    alt: Grade 5/6 students working with puzzle blocks during math
 teacher_photos:
   - name: Sam Recke-Smith
     bio:

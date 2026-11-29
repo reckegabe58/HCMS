@@ -16,7 +16,34 @@ door_photo: /assets/images/classrooms/kindergarten/door-photo.jpg
 hero_image: /assets/images/classrooms/kindergarten/hero-banner.jpg
 newsletter_folder: kindergarten
 show_daily_schedule: true
-show_photo_gallery: false
+show_photo_gallery: true
+photos:
+  - src: /assets/images/classrooms/kindergarten/kindergarten-oji-cree-language-1.jpg
+    alt: Kindergarten students in an Oji-Cree language lesson with Ms. Brenda on the smartboard
+  - src: /assets/images/classrooms/kindergarten/kindergarten-oji-cree-language-2.jpg
+    alt: Kindergarten students on a Zoom Oji-Cree language lesson with Ms. Brenda
+  - src: /assets/images/classrooms/kindergarten/kindergarten-oji-cree-language-3.jpg
+    alt: Kindergarten students colouring an Oji-Cree weather vocabulary sheet
+  - src: /assets/images/classrooms/kindergarten/kindergarten-hand-drum-teaching.jpg
+    alt: A knowledge keeper playing a hand drum for Kindergarten students on the Seven Grandfather Teachings rug
+  - src: /assets/images/classrooms/kindergarten/kindergarten-circle-time-guitar.jpg
+    alt: Kindergarten students during circle time on the Seven Grandfather Teachings rug
+  - src: /assets/images/classrooms/kindergarten/kindergarten-orange-shirt-day.jpg
+    alt: Kindergarten students painting orange shirt cut-outs for Every Child Matters
+  - src: /assets/images/classrooms/kindergarten/kindergarten-berry-picking.jpg
+    alt: Kindergarten students picking rosehips and berries in the forest
+  - src: /assets/images/classrooms/kindergarten/kindergarten-outdoor-circle.jpg
+    alt: Kindergarten students sitting together outdoors during a land-based learning activity
+  - src: /assets/images/classrooms/kindergarten/kindergarten-print-making.jpg
+    alt: Kindergarten students at a leaf print-making station during Culture Week
+  - src: /assets/images/classrooms/kindergarten/kindergarten-leaf-rubbing-art.jpg
+    alt: Kindergarten students creating leaf-themed crayon art
+  - src: /assets/images/classrooms/kindergarten/kindergarten-dot-day.jpg
+    alt: Kindergarten students creating dot-pattern art for International Dot Day
+  - src: /assets/images/classrooms/kindergarten/kindergarten-building-blocks.jpg
+    alt: Kindergarten students building together with interlocking blocks
+  - src: /assets/images/classrooms/kindergarten/kindergarten-classroom-building.jpg
+    alt: A Kindergarten student building with magnetic tiles in the classroom
 teacher_photos:
   - name: Your Kindergarten Team
     photo: /assets/images/classrooms/kindergarten/kindergarten-team-headshot.jpg
