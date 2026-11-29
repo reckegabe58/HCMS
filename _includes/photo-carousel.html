@@ -1,4 +1,4 @@
-<!-- Photo Carousel - Auto-rotating gallery -->
+<!-- Photo Carousel - Auto-rotating gallery with arrow nav + counter -->
 <div class="photo-carousel" data-interval="{{ include.interval | default: 5000 }}">
   <div class="carousel-viewport">
     <div class="carousel-track">
@@ -12,6 +12,22 @@
       </div>
       {% endfor %}
     </div>
+
+    {% if photos.size > 1 %}
+    <button type="button" class="carousel-arrow carousel-arrow-prev" aria-label="Previous photo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m15 18-6-6 6-6"></path>
+      </svg>
+    </button>
+    <button type="button" class="carousel-arrow carousel-arrow-next" aria-label="Next photo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m9 18 6-6-6-6"></path>
+      </svg>
+    </button>
+    <div class="carousel-counter">
+      <span class="carousel-counter-current">1</span> / {{ photos.size }}
+    </div>
+    {% endif %}
   </div>
 
   {% if photos.size > 1 %}
@@ -31,6 +47,9 @@
     const track = carousel.querySelector('.carousel-track');
     const slides = carousel.querySelectorAll('.carousel-slide');
     const dots = carousel.querySelectorAll('.carousel-dot');
+    const prevBtn = carousel.querySelector('.carousel-arrow-prev');
+    const nextBtn = carousel.querySelector('.carousel-arrow-next');
+    const counter = carousel.querySelector('.carousel-counter-current');
     const interval = parseInt(carousel.dataset.interval) || 5000;
 
     if (slides.length <= 1) return;
@@ -46,10 +65,15 @@
 
       slides[currentIndex].classList.add('active');
       dots[currentIndex]?.classList.add('active');
+      if (counter) counter.textContent = currentIndex + 1;
     }
 
     function nextSlide() {
       goToSlide(currentIndex + 1);
+    }
+
+    function prevSlide() {
+      goToSlide(currentIndex - 1);
     }
 
     function startAutoPlay() {
@@ -69,6 +93,17 @@
         goToSlide(index);
         startAutoPlay(); // Reset timer on manual navigation
       });
+    });
+
+    // Arrow click handlers
+    prevBtn?.addEventListener('click', () => {
+      prevSlide();
+      startAutoPlay();
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      nextSlide();
+      startAutoPlay();
     });
 
     // Pause on hover
