@@ -4710,13 +4710,13 @@ body.classroom-gate-locked {
   background: var(--bg-200);
 }
 
-.partner-featured .section-title,
-.partner-featured .section-subtitle {
-  color: var(--text-dark);
-}
-
-.partner-featured .title-accent {
-  color: var(--primary-100);
+.partnerships-intro .intro-text {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  line-height: 1.7;
 }
 
 .partner-services-list {
@@ -4739,14 +4739,6 @@ body.classroom-gate-locked {
   left: 0;
   color: var(--accent-green);
   font-weight: bold;
-}
-
-.partner-content .placeholder-list {
-  color: rgba(255, 255, 255, 0.8);
-}
-
-.partner-content .btn-primary {
-  margin-top: var(--space-lg);
 }
 
 .partners-grid {
@@ -4808,18 +4800,25 @@ body.classroom-gate-locked {
 }
 
 .partner-card-featured p,
-.partner-card-featured ul {
-  text-align: left;
-}
-
-.partner-card-featured .partner-services-list {
-  display: inline-block;
+.partner-card-featured ul,
+.partner-card-featured h4 {
   text-align: left;
 }
 
 .partner-card h3 {
   color: var(--text-dark);
   margin-bottom: var(--space-md);
+}
+
+.partner-tagline {
+  color: var(--primary-100);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-md);
+}
+
+.partner-card h3 + .partner-tagline {
+  margin-top: calc(var(--space-md) * -1);
 }
 
 .partner-card h4 {
