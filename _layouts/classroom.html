@@ -140,6 +140,20 @@ layout: default
 </section>
 {% endif %}
 
+<!-- Photo Gallery - Full Width Feature (shown right after the hero, not the hero itself) -->
+{% unless page.hero_carousel %}
+{% if page.photos and page.photos.size > 0 %}
+<section class="classroom-gallery-feature">
+  <div class="container">
+    <h2 class="section-title-center" style="margin-bottom: var(--space-xl);">Classroom Photos</h2>
+    <div class="gallery-feature-wrapper">
+      {% include photo-carousel.html photos=page.photos interval=5000 %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% endunless %}
+
 <!-- Classroom Content - Two Column Layout -->
 <section class="classroom-content main-area">
   <div class="container">
@@ -301,18 +315,6 @@ layout: default
     </div>
   </div>
 </section>
-
-<!-- Photo Gallery - Full Width Feature -->
-{% if page.photos and page.photos.size > 0 %}
-<section class="classroom-gallery-feature">
-  <div class="container">
-    <h2 class="section-title-center" style="margin-bottom: var(--space-xl);">Classroom Photos</h2>
-    <div class="gallery-feature-wrapper">
-      {% include photo-carousel.html photos=page.photos interval=5000 %}
-    </div>
-  </div>
-</section>
-{% endif %}
 
 {% endif %}
 
