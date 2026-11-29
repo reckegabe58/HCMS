@@ -153,7 +153,7 @@ subtitle: Learning opportunities at Henry Coaster Memorial School
         </div>
         <h3>Special Education & Wellness</h3>
         <p>
-          Comprehensive support services including Anderson Support Services, Creative Therapy, and multi-tiered interventions through Lexia and Symphony Math.
+          Comprehensive support services including Creative Therapy and multi-tiered interventions through Lexia and Symphony Math.
         </p>
       </div>
     </div>
