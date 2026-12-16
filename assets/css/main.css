@@ -5037,6 +5037,94 @@ body.classroom-gate-locked {
 }
 
 /* ========================================
+   HOLIDAY BANNER (homepage announcement)
+   ======================================== */
+
+.holiday-banner {
+  background: var(--bg-200);
+  border-top: 4px solid var(--accent-100);
+  border-bottom: 1px solid var(--bg-100);
+  padding: var(--space-2xl) 0;
+}
+
+.holiday-banner-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+  flex-wrap: wrap;
+}
+
+.holiday-banner-icon {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, var(--primary-100) 0%, var(--primary-200) 100%);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-primary);
+}
+
+.holiday-banner-text {
+  flex: 1;
+  min-width: 260px;
+}
+
+.holiday-banner-badge {
+  display: inline-block;
+  background: var(--primary-100);
+  color: var(--white);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  padding: 4px var(--space-sm);
+  border-radius: var(--radius-full);
+  margin-bottom: var(--space-sm);
+  letter-spacing: 0.02em;
+}
+
+.holiday-banner-text h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  color: var(--text-dark);
+  margin-bottom: var(--space-sm);
+}
+
+.holiday-banner-text p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.holiday-banner-action {
+  flex-shrink: 0;
+}
+
+.holiday-banner-action .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .holiday-banner-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .holiday-banner-action {
+    width: 100%;
+  }
+
+  .holiday-banner-action .btn-primary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ========================================
    VIDEO & SCHEDULE TWO-COLUMN SECTION
    ======================================== */
 
